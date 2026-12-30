@@ -5649,6 +5649,16 @@
 	)
 	(wire
 		(pts
+			(xy 156.21 158.75) (xy 148.59 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57fa7dcc-3021-404f-ab92-01bfe1b479a9")
+	)
+	(wire
+		(pts
 			(xy 50.8 76.2) (xy 50.8 74.93)
 		)
 		(stroke
@@ -5939,6 +5949,16 @@
 	)
 	(wire
 		(pts
+			(xy 156.21 156.21) (xy 138.43 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89c6e75b-e1ed-4850-9c05-7eff970a3442")
+	)
+	(wire
+		(pts
 			(xy 149.86 21.59) (xy 149.86 25.4)
 		)
 		(stroke
@@ -6036,6 +6056,16 @@
 			(type default)
 		)
 		(uuid "94cd0d9b-7298-4f04-bf83-d189529bb56e")
+	)
+	(wire
+		(pts
+			(xy 148.59 158.75) (xy 148.59 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94cfb9f8-5a24-475f-bacc-59e86f26d1de")
 	)
 	(wire
 		(pts
@@ -6216,6 +6246,16 @@
 			(type default)
 		)
 		(uuid "b0a58143-9ff2-4a06-a4f2-94742359c7a8")
+	)
+	(wire
+		(pts
+			(xy 138.43 156.21) (xy 138.43 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1f25e28-76e5-425b-b5f1-3d03e551462f")
 	)
 	(wire
 		(pts
@@ -6918,6 +6958,17 @@
 		)
 		(uuid "8800e762-6640-4e82-9a35-b9d4fd90331a")
 	)
+	(hierarchical_label "I2C1-SCL"
+		(shape input)
+		(at 156.21 158.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8ed11011-0af5-43b9-9de4-aedf35d5cb15")
+	)
 	(hierarchical_label "~{BNO-RST}"
 		(shape input)
 		(at 186.69 95.25 0)
@@ -6939,6 +6990,17 @@
 			(justify left)
 		)
 		(uuid "a79d2701-3aeb-4e1c-9723-1703202fc573")
+	)
+	(hierarchical_label "I2C1-SDA"
+		(shape input)
+		(at 156.21 156.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b3588fe6-0e88-42b5-bf86-ad50d8df6ded")
 	)
 	(hierarchical_label "I2C1-SCL"
 		(shape input)
