@@ -9041,7 +9041,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 29.21 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -9276,7 +9276,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 129.54 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -9356,7 +9356,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 238.76 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -9594,7 +9594,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 222.25 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -9676,7 +9676,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.5x1.5mm_Drill0.7mm"
 			(at 36.83 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -9754,7 +9754,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 224.79 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -9836,7 +9836,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Coaxial:U.FL_Molex_MCRF_73412-0110_Vertical"
 			(at 93.98 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -10076,7 +10076,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 85.09 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -10629,7 +10629,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 30.48 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -11300,7 +11300,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TerminalBlock:TerminalBlock_Xinya_XY308-2.54-4P_1x04_P2.54mm_Horizontal"
 			(at 264.16 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -11464,7 +11464,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 24.13 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -11545,7 +11545,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 207.01 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -11703,7 +11703,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 38.1 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -11785,7 +11785,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
 			(at 91.44 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -11866,7 +11866,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 204.47 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -11947,7 +11947,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 154.94 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -12500,7 +12500,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
 			(at 85.09 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -12826,7 +12826,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 73.66 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -12906,7 +12906,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 127 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -12987,7 +12987,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 196.85 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -13067,7 +13067,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 67.31 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -13148,7 +13148,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 68.58 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -13230,7 +13230,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 130.81 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -13311,7 +13311,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 91.44 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -13391,7 +13391,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 154.94 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -13788,7 +13788,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TerminalBlock:TerminalBlock_Xinya_XY308-2.54-4P_1x04_P2.54mm_Horizontal"
 			(at 264.16 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -13953,7 +13953,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Coaxial:U.FL_Molex_MCRF_73412-0110_Vertical"
 			(at 100.33 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -14114,7 +14114,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 212.09 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -15092,7 +15092,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.5x1.5mm_Drill0.7mm"
 			(at 25.4 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -15408,7 +15408,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 62.23 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -15644,7 +15644,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 200.66 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -15725,7 +15725,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 102.87 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -15981,7 +15981,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 96.52 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -16139,7 +16139,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 105.41 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -16219,7 +16219,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 34.29 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -16299,7 +16299,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 17.78 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -16480,7 +16480,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 91.44 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -16560,7 +16560,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 54.61 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -16718,7 +16718,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 41.91 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -16800,7 +16800,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 27.94 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -16961,7 +16961,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_1.5x1.5mm_Drill0.7mm"
 			(at 25.4 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -17440,7 +17440,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 199.39 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -17522,7 +17522,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 176.53 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -17604,7 +17604,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 91.44 147.32 0)
 			(hide yes)
 			(show_name no)
