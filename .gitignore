@@ -1,0 +1,2 @@
+# KiCad lock files: they only record which machine has a file open
+*.lck
