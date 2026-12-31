@@ -36,7 +36,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "TPS3700DDCR:SOT95P280X110-6N"
+			(property "Footprint" "1_ion-lib:SOT95P280X110-6N"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -308,7 +308,7 @@
 					)
 				)
 			)
-			(property "Footprint" "QFN16_3X3_SEM"
+			(property "Footprint" "1_ion-lib:QFN16_3X3_SEM"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11008,7 +11008,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TPS3700DDCR:SOT95P280X110-6N"
+		(property "Footprint" "1_ion-lib:SOT95P280X110-6N"
 			(at 120.65 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -11952,7 +11952,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "1_ion-lib:QFN16_3X3_SEM"
 			(at 66.04 109.22 0)
 			(hide yes)
 			(show_name no)

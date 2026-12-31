@@ -36,7 +36,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "BNO085:IC_BNO085"
+			(property "Footprint" "1_ion-lib:IC_BNO085"
 				(at 1.27 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -759,7 +759,7 @@
 					)
 				)
 			)
-			(property "Footprint" "MMC5983MA_MEM"
+			(property "Footprint" "1_ion-lib:MMC5983MA_MEM"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11096,7 +11096,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "1_ion-lib:MMC5983MA_MEM"
 			(at 214.63 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -14563,7 +14563,7 @@
 				)
 			)
 		)
-		(property "Footprint" "BNO085:IC_BNO085"
+		(property "Footprint" "1_ion-lib:IC_BNO085"
 			(at 229.87 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -16381,7 +16381,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_LGA:LGA-8_3x5mm_P1.25mm"
+		(property "Footprint" "1_ion-lib:MS5607-02BA"
 			(at 50.8 36.83 0)
 			(hide yes)
 			(show_name no)
